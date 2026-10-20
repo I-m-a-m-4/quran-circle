@@ -1,6 +1,8 @@
 import os
 from PIL import Image, ImageDraw
 
+import utils.transport
+import utils.session
 def create_icon(size):
     # Create high-res image with orange background and rounded corners
     img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
